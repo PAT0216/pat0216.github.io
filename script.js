@@ -164,7 +164,7 @@ function initTypingEffect() {
         'Data Scientist',
         'Machine Learning Engineer',
         'AI / GenAI Developer',
-        'Master of Data Science Candidate',
+        'UBC Master of Data Science',
         'Financial Data Analyst'
     ];
 

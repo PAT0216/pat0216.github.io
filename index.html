@@ -123,20 +123,20 @@
                 <span class="typing-text">Data Scientist</span>
             </p>
             <p class="hero-description">
-                Specializing in <span class="highlight">Machine Learning</span>, <span class="highlight">Deep Learning</span>, and <span class="highlight">serverless MLOps</span> with a strong foundation in <span class="highlight">financial analytics</span>. Master's candidate at UBC with a unique dual MBA-Tech background.
+                Specializing in <span class="highlight">Machine Learning</span>, <span class="highlight">Deep Learning</span>, and <span class="highlight">serverless MLOps</span> with a strong foundation in <span class="highlight">financial analytics</span>. Master of Data Science graduate from UBC with a dual MBA-Tech background.
             </p>
             <div class="hero-stats">
                 <div class="stat">
-                    <span class="stat-value">+18.8%</span>
-                    <span class="stat-label">Alpha over SPY (Live)</span>
+                    <span class="stat-value">+17.8%</span>
+                    <span class="stat-label">Live ML CAGR (vs +5.5% SPY)</span>
                 </div>
                 <div class="stat">
-                    <span class="stat-value">1.54</span>
-                    <span class="stat-label">Sharpe Ratio</span>
+                    <span class="stat-value">96.5%</span>
+                    <span class="stat-label">Calibrated Precision (45% Cov)</span>
                 </div>
                 <div class="stat">
                     <span class="stat-value">4.3M+</span>
-                    <span class="stat-label">Data Points Processed</span>
+                    <span class="stat-label">Market Rows Processed</span>
                 </div>
             </div>
             <div class="hero-cta">
@@ -164,8 +164,8 @@
                         stroke="#666" stroke-width="1" stroke-dasharray="4" />
                 </svg>
                 <div class="chart-legend">
-                    <span class="legend-item"><span class="legend-dot momentum"></span>Momentum Strategy</span>
-                    <span class="legend-item"><span class="legend-dot benchmark"></span>S&P 500</span>
+                    <span class="legend-item"><span class="legend-dot momentum"></span>ML & Momentum (Live)</span>
+                    <span class="legend-item"><span class="legend-dot benchmark"></span>S&P 500 (SPY)</span>
                 </div>
             </div>
         </div>
@@ -190,10 +190,10 @@
                         I'm a Data Scientist and Machine Learning Engineer specializing in building, validating, and deploying machine learning models, serverless MLOps pipelines, and financial optimization systems.
                     </p>
                     <p>
-                        My background is uniquely positioned at the intersection of computer engineering and financial analytics. I hold a dual B.Tech in Computer Engineering & MBA in Finance from NMIMS, and am completing my Master of Data Science at the University of British Columbia (UBC).
+                        My background sits at the intersection of computer engineering and financial analytics. I hold a Master of Data Science from the University of British Columbia (UBC), alongside a dual MBA in Finance and B.Tech in Computer Engineering from NMIMS.
                     </p>
                     <p>
-                        I build production-grade AI systems, MLOps solutions, and quantitative tools—like my Paper Trader AI platform running 3 live strategies, and my automated property pre-fill pipeline built with foundation models at Square One Insurance.
+                        I build production-grade AI systems, MLOps pipelines, and quantitative tools, including my Paper Trader AI platform running 3 live strategies on AWS Lambda, and my automated property pre-fill pipeline built with fine-tuned foundation models for Square One Insurance.
                     </p>
                     <div class="about-highlights">
                         <div class="highlight-item">
@@ -236,29 +236,29 @@
             <div class="project-featured">
                 <div class="project-featured-content">
                     <span class="project-label">Featured Project</span>
-                    <h3 class="project-title">Satellite Imagery - Property Attribute Prediction Pipeline</h3>
+                    <h3 class="project-title">Aerial Imagery Property Attribute Prediction Pipeline</h3>
                     <div class="project-description">
                         <p>
-                            <strong>Automated prediction pipeline.</strong> Developed for Square One Insurance to pre-fill property attributes on insurance quote forms, reducing customer abandonment. Masked building footprints using Microsoft Building Footprints with fallback custom U-Net models, extracting features using Clay/DINOv2 mapping to an XGBoost classification head.
+                            <strong>Automated quote pre-fill pipeline.</strong> Built for Square One Insurance across 5,516 validated Metro Vancouver buildings (75cm resolution aerial imagery) to pre-fill roof material on home insurance quote forms and reduce customer drop-off. Combines 3-tier building footprint masking (Microsoft Footprints, OSM, and custom ResNet-34 U-Net) with supervised contrastive fine-tuned DINOv2, Logistic Regression, and isotonic calibration evaluated strictly on 40 unseen postal areas (FSAs).
                         </p>
-                        <p class="disclaimer"><strong>Performance:</strong> Achieved 96.83% precision at 95% confidence threshold with 35.46% spatial coverage. Runs 26x faster than Swin/Clay backbones.</p>
+                        <p class="disclaimer"><strong>Performance:</strong> 96.5% precision at 45.0% automated coverage (95% threshold), or 92% precision at 82% coverage (80% threshold), with 0.836 test Macro-F1 and 0.021 calibrated ECE.</p>
                     </div>
                     <div class="project-metrics">
                         <div class="metric">
-                            <span class="metric-value positive">96.83%</span>
+                            <span class="metric-value positive">96.5%</span>
                             <span class="metric-label">Precision</span>
                         </div>
                         <div class="metric">
-                            <span class="metric-value">35.46%</span>
-                            <span class="metric-label">Coverage</span>
+                            <span class="metric-value">45.0%</span>
+                            <span class="metric-label">Auto-Fill Cov</span>
                         </div>
                         <div class="metric">
-                            <span class="metric-value">26x</span>
-                            <span class="metric-label">Speedup</span>
+                            <span class="metric-value">0.836</span>
+                            <span class="metric-label">Test Macro-F1</span>
                         </div>
                         <div class="metric">
-                            <span class="metric-value">95%</span>
-                            <span class="metric-label">Confidence</span>
+                            <span class="metric-value">0.021</span>
+                            <span class="metric-label">Calibrated ECE</span>
                         </div>
                     </div>
                     <ul class="project-tech">
@@ -266,9 +266,9 @@
                         <li>PyTorch</li>
                         <li>DINOv2</li>
                         <li>U-Net</li>
-                        <li>SAM</li>
-                        <li>Clay</li>
-                        <li>Docker</li>
+                        <li>Scikit-learn</li>
+                        <li>MLflow</li>
+                        <li>AWS S3</li>
                     </ul>
                     <div class="project-links">
                         <span class="project-link">
@@ -287,35 +287,35 @@
                                 stroke-width="2">
                                 <polyline points="9 18 15 12 9 6" />
                             </svg>
-                            Technical Details & Risk Metrics
+                            Technical Details & Validation Metrics
                         </summary>
                         <div class="details-content">
                             <div class="details-grid">
                                 <div class="details-card">
                                     <h5>Model Pipeline</h5>
                                     <ul>
-                                        <li><strong>Feature Extractor:</strong> Meta DINOv2 self-supervised model</li>
-                                        <li><strong>Fallback Decoder:</strong> Custom U-Net for boundary refinement</li>
-                                        <li><strong>Building Footprints:</strong> Microsoft Building Footprints integration</li>
-                                        <li><strong>Output Calibration:</strong> Isotonic regression & Platt scaling</li>
+                                        <li><strong>Backbone:</strong> 3-block SupCon fine-tuned Meta DINOv2 + Logistic Regression</li>
+                                        <li><strong>3-Tier Segmentation:</strong> Microsoft Footprints, OSM, and custom ResNet-34 U-Net (0.69 IoU vs SAM2 0.35)</li>
+                                        <li><strong>Preprocessing:</strong> Fixed 40m crop with ImageNet-mean background neutralization</li>
+                                        <li><strong>Calibration:</strong> Isotonic regression (selected over Platt scaling, 0.021 ECE)</li>
                                     </ul>
                                 </div>
                                 <div class="details-card">
-                                    <h5>Performance & Scale</h5>
+                                    <h5>Performance & Holdout</h5>
                                     <ul>
-                                        <li><strong>Precision:</strong> 96.83% at 95% confidence threshold</li>
-                                        <li><strong>Quote Pre-fill:</strong> 35.46% automated coverage</li>
-                                        <li><strong>Throughput:</strong> 26x faster feature extraction vs Swin/Clay</li>
-                                        <li><strong>Inference:</strong> Optimized batch sizes for large-scale raster tiles</li>
+                                        <li><strong>Strict Auto-Fill:</strong> 96.5% precision at 45.0% coverage (95% threshold)</li>
+                                        <li><strong>Volume Option:</strong> 92.0% precision at 82.0% coverage (80% threshold)</li>
+                                        <li><strong>Spatial Generalization:</strong> 0.836 Macro-F1 across 40 held-out FSAs (caught Clay spatial leakage 0.502 vs 0.382)</li>
+                                        <li><strong>Data Audit:</strong> Audited 9,178 quote coordinates down to 5,516 validated buildings</li>
                                     </ul>
                                 </div>
                                 <div class="details-card">
                                     <h5>Engineering Quality</h5>
                                     <ul>
-                                        <li><strong>Containerization:</strong> Dockerized inference container for AWS deployment</li>
-                                        <li><strong>Pipelines:</strong> End-to-end data pipelines from TIFF raster processing</li>
-                                        <li><strong>Testing:</strong> Cross-validated calibration curves to verify reliability</li>
-                                        <li><strong>Artifacts:</strong> Standardized JSON metadata output for database ingestion</li>
+                                        <li><strong>Pipeline:</strong> Reproducible 6-stage batch inference and scoring workflow</li>
+                                        <li><strong>Tracking:</strong> MLflow experiment tracking with artifacts stored on AWS S3</li>
+                                        <li><strong>Testing:</strong> 90 automated pytest tests validating preprocessing and scoring</li>
+                                        <li><strong>Governance:</strong> Business-owned confidence thresholds for safe quote pre-fill</li>
                                     </ul>
                                 </div>
                             </div>
@@ -331,14 +331,14 @@
                             <span class="terminal-title">property-attribute-pipeline</span>
                         </div>
                         <div class="terminal-body">
-                            <pre><code><span class="comment"># Running self-supervised feature extraction</span>
-<span class="prompt">$</span> python predict.py --input satellite_img.tif
+                            <pre><code><span class="comment"># Running calibrated roof-type inference (40-FSA holdout)</span>
+<span class="prompt">$</span> python predict.py --backbone dinov2-supcon
 
-<span class="output">Feature Extraction: </span><span class="value-green">26x Speedup</span> vs Clay
-<span class="output">Building Footprints:</span><span class="value-green">MS Footprints + U-Net</span>
-<span class="output">Calibration:        </span><span class="value-green">96.83% Precision</span> (35.46% Coverage)
+<span class="output">Model:       </span><span class="value-green">SupCon DINOv2 + LogReg</span> (0.836 Macro-F1)
+<span class="output">Footprints:  </span><span class="value-green">MS + OSM + U-Net</span> (0.69 IoU)
+<span class="output">Calibration: </span><span class="value-green">96.5% Precision</span> (45.0% Coverage, 0.021 ECE)
 
-<span class="success">ACTUARIAL THRESHOLD MET: Pre-fill payloads generated.</span></code></pre>
+<span class="success">THRESHOLD MET: Safe pre-fill payloads ready (90 tests passed).</span></code></pre>
                         </div>
                     </div>
                 </div>
@@ -351,37 +351,34 @@
                     <h3 class="project-title">Paper Trader AI</h3>
                     <div class="project-description">
                         <p>
-                            <strong>I built a trading system that runs itself.</strong> Three strategies compete
-                            head-to-head on the S&P 500: momentum, XGBoost, and LSTM. Backtested on 9 years of data,
-                            now running live with automated daily trades.
+                            <strong>Automated triple-portfolio systematic trading platform.</strong> Three models compete head-to-head on 503 S&P 500 equities with identical $10,000 starting capital: 12-1 Month Momentum, multi-horizon XGBoost, and 60-day sequence LSTM, running autonomously via Dockerized AWS Lambda and GitHub Actions with modeled 5 bps slippage and pre-trade risk controls.
                         </p>
-                        <p class="disclaimer"><strong>Live results (Oct 2025 – May 2026):</strong> Momentum leads at
-                            +18.8% Alpha over SPY, 1.54 Sharpe. Paper trading only.
-                        </p>
+                        <p class="disclaimer"><strong>Live results (Oct 2025 - Dec 2026, 301 trading days):</strong> XGBoost ML leads at +17.78% CAGR (+21.59% cumulative), Momentum at +17.08% CAGR (+20.73%), Eq-Wt Blend at +15.09% CAGR (0.66 Sharpe), vs SPY +5.54% CAGR (+6.65%). Paper trading only.</p>
                     </div>
                     <div class="project-metrics">
                         <div class="metric">
-                            <span class="metric-value positive">+18.8%</span>
-                            <span class="metric-label">Alpha over SPY</span>
+                            <span class="metric-value positive">+17.8%</span>
+                            <span class="metric-label">ML CAGR (Live)</span>
                         </div>
                         <div class="metric">
-                            <span class="metric-value">1.54</span>
-                            <span class="metric-label">Sharpe Ratio</span>
+                            <span class="metric-value positive">+17.1%</span>
+                            <span class="metric-label">Momentum CAGR</span>
                         </div>
                         <div class="metric">
-                            <span class="metric-value">3</span>
-                            <span class="metric-label">Models Live</span>
+                            <span class="metric-value">0.66</span>
+                            <span class="metric-label">Blend Sharpe</span>
                         </div>
                         <div class="metric">
                             <span class="metric-value">4.3M+</span>
-                            <span class="metric-label">Data Points</span>
+                            <span class="metric-label">Market Rows</span>
                         </div>
                     </div>
                     <ul class="project-tech">
                         <li>Python</li>
                         <li>XGBoost</li>
                         <li>TensorFlow</li>
-                        <li>Pandas</li>
+                        <li>AWS Lambda</li>
+                        <li>Docker</li>
                         <li>GitHub Actions</li>
                         <li>Streamlit</li>
                     </ul>
@@ -417,31 +414,30 @@
                         <div class="details-content">
                             <div class="details-grid">
                                 <div class="details-card">
-                                    <h5>Risk Management</h5>
+                                    <h5>Risk Management (Live)</h5>
                                     <ul>
-                                        <li><strong>Max Drawdown:</strong> -9.1% (vs SPY -5.1%)</li>
-                                        <li><strong>Stop-Loss:</strong> 15% per position</li>
-                                        <li><strong>Position Limits:</strong> 15% per stock, 30% per sector</li>
-                                        <li><strong>Transaction Costs:</strong> 5 bps slippage modeled</li>
+                                        <li><strong>Max Drawdown:</strong> -12.0% Eq-Wt Blend (-19.8% ML, -23.8% Mom, -10.8% LSTM vs -11.5% SPY)</li>
+                                        <li><strong>Stop-Loss & Circuit Breaker:</strong> 15% trailing stop-loss + portfolio drawdown halt</li>
+                                        <li><strong>Position Limits:</strong> 15% max single stock, 30% max sector, volatility-scaled sizing</li>
+                                        <li><strong>Transaction Costs:</strong> 5 bps modeled slippage per side</li>
                                     </ul>
                                 </div>
                                 <div class="details-card">
-                                    <h5>Strategy Breakdown</h5>
+                                    <h5>Live Strategy Breakdown (301d)</h5>
                                     <ul>
-                                        <li><strong>Momentum:</strong> 12-1 month price factor (Fama-French)</li>
-                                        <li><strong>ML:</strong> XGBoost + 15 features (RSI, MACD, etc.)</li>
-                                        <li><strong>DL:</strong> LSTM with 60-day sequences</li>
-                                        <li><strong>Universe:</strong> S&P 500 (503 stocks)</li>
+                                        <li><strong>XGBoost ML:</strong> +17.78% CAGR (+21.59% cum, 0.57 Sharpe, Beta 1.36)</li>
+                                        <li><strong>Momentum (12-1M):</strong> +17.08% CAGR (+20.73% cum, 0.58 Sharpe, Beta 1.16)</li>
+                                        <li><strong>LSTM Net (60d):</strong> +6.31% CAGR (+7.58% cum, 0.22 Sharpe, Beta 0.41)</li>
+                                        <li><strong>Benchmark (SPY):</strong> +5.54% CAGR (+6.65% cum, 0.17 Sharpe, 503-stock universe)</li>
                                     </ul>
                                 </div>
                                 <div class="details-card">
-                                    <h5>Engineering</h5>
+                                    <h5>Engineering & Cloud MLOps</h5>
                                     <ul>
-                                        <li><strong>Tests:</strong> 75 unit tests with CI/CD</li>
-                                        <li><strong>Automation:</strong> 6 GitHub Actions workflows</li>
-                                        <li><strong>Infrastructure:</strong> Docker-ready, SQLite cache</li>
-                                        <li><strong>Data Quality:</strong> Point-in-time universe (no look-ahead bias)
-                                        </li>
+                                        <li><strong>Serverless Compute:</strong> Dockerized AWS Lambda (bypasses 250 MB zip cap) + EventBridge</li>
+                                        <li><strong>State & Automation:</strong> Git-tracked execution ledgers, AWS S3, SQLite cache, GitHub Actions</li>
+                                        <li><strong>Validation:</strong> Walk-forward T+1 open execution + automated unit tests in CI</li>
+                                        <li><strong>Live UI:</strong> Auto-refreshed Streamlit dashboard updated every weekday</li>
                                     </ul>
                                 </div>
                             </div>
@@ -457,15 +453,16 @@
                             <span class="terminal-title">paper-trader</span>
                         </div>
                         <div class="terminal-body">
-                            <pre><code><span class="comment"># Paper Trader AI - Live Performance</span>
+                            <pre><code><span class="comment"># Paper Trader AI - Live NAV (Oct 2025 - Dec 2026)</span>
 <span class="prompt">$</span> python main.py --status
 
-<span class="output">System:  </span><span class="value-green">LIVE</span> since Oct 2025
-<span class="output">Leader:  </span><span class="value-green">Momentum +18.8% Alpha</span> (vs SPY +3.94%)
-<span class="output">Sharpe:  1.54 | Excess: +14.86%</span>
+<span class="output">Window:     </span><span class="value-green">301 trading days</span> (1.19 yrs live)
+<span class="output">XGBoost ML: </span><span class="value-green">+17.78% CAGR</span> (+21.59% cum | $12,153)
+<span class="output">Momentum:   </span><span class="value-green">+17.08% CAGR</span> (+20.73% cum | $12,069)
+<span class="output">Eq-Wt Blend:</span><span class="value-green">+15.09% CAGR</span> (0.66 Sharpe | -12.0% DD)
+<span class="output">SPY Bench:  </span>+5.54% CAGR  (+6.65% cum | $10,665)
 
-<span class="success">All 3 models running autonomously.</span>
-<span class="metric-line">View live dashboard for real-time updates →</span></code></pre>
+<span class="success">All 3 models running autonomously on AWS Lambda.</span></code></pre>
                         </div>
                     </div>
                 </div>
@@ -505,9 +502,9 @@
                         <li>DuckDB</li>
                         <li>Parquet</li>
                         <li>FAISS</li>
+                        <li>BM25</li>
                         <li>Ollama</li>
-                        <li>Hugging Face</li>
-                        <li>MLflow</li>
+                        <li>Streamlit</li>
                     </ul>
                     <div class="project-links">
                         <a href="https://github.com/UBC-MDS/Amazon_recommender_search_assistant" target="_blank" class="project-link">
@@ -550,12 +547,12 @@
                                     </ul>
                                 </div>
                                 <div class="details-card">
-                                    <h5>MLOps & Reliability</h5>
+                                    <h5>Grounding & Interface</h5>
                                     <ul>
-                                        <li><strong>Tracking:</strong> Logged hyperparameter runs and RRF alpha weights in MLflow</li>
-                                        <li><strong>Validation:</strong> Ground-truth evaluation dataset for retrieval metrics</li>
-                                        <li><strong>Caching:</strong> Redis-based caching of semantic embeddings</li>
-                                        <li><strong>APIs:</strong> FastAPI server with async connection pooling</li>
+                                        <li><strong>Dataset:</strong> 94K+ Amazon appliance products and ~2.1M customer reviews</li>
+                                        <li><strong>Guardrails:</strong> Citation-enforcing prompts to prevent unsupported outputs</li>
+                                        <li><strong>Batching:</strong> Batched embedding generation (size 512) with cached ID-only FAISS index</li>
+                                        <li><strong>App:</strong> Interactive Streamlit interface with sub-30s cold boot (down from ~12 min)</li>
                                     </ul>
                                 </div>
                             </div>
@@ -605,17 +602,17 @@
                         </div>
                         <span class="timeline-date">Apr 2026 - Jun 2026</span>
                         <ul class="timeline-details">
-                            <li>Developed an automated prediction pipeline using <strong>0.5m x 0.5m</strong> resolution satellite imagery to pre-fill property attributes on insurance quote forms, reducing customer abandonment.</li>
-                            <li>Masked building footprints using Microsoft Building Footprints, with a fallback to custom U-Net segmentation models when footprints are missing.</li>
-                            <li>Extracted fixed features using Clay and DINOv2 foundation models, mapping them to an XGBoost classification head with data augmentation, fine-tuning, and regularization.</li>
-                            <li>Performed prediction confidence calibration (Platt scaling, isotonic regression) to deliver high-certainty inputs necessary for actuarial pricing, tracking experiments via MLflow on AWS.</li>
+                            <li>Developed an automated prediction pipeline using <strong>75cm resolution</strong> aerial imagery across 5,516 validated Metro Vancouver buildings (40 held-out FSAs) to pre-fill roof material on home quote forms and reduce customer abandonment.</li>
+                            <li>Built a 3-tier building footprint masking pipeline (Microsoft Building Footprints, OpenStreetMap, and custom ResNet-34 U-Net at 0.69 IoU vs SAM2 0.35) with ImageNet-mean background neutralization.</li>
+                            <li>Fine-tuned DINOv2 with supervised contrastive learning and Logistic Regression (0.836 test Macro-F1) after benchmarking 5 vision encoders and flagging Clay spatial leakage (0.502 random vs 0.382 FSA holdout).</li>
+                            <li>Applied isotonic regression calibration (0.021 ECE) to automate 45.0% of quotes at 96.5% precision (or 82% at 92% precision), backed by MLflow tracking on AWS S3 and 90 automated pytest tests.</li>
                         </ul>
                         <div class="timeline-tags">
                             <span>Python</span>
                             <span>PyTorch</span>
                             <span>DINOv2</span>
                             <span>U-Net</span>
-                            <span>Docker</span>
+                            <span>MLflow</span>
                         </div>
                     </div>
                 </div>
@@ -629,12 +626,9 @@
                         </div>
                         <span class="timeline-date">May 2024 - Sep 2024</span>
                         <ul class="timeline-details">
-                            <li>Analyzed 5+ years of historical performance data for 50+ mutual funds to develop a
-                                data-driven model, improving product basket construction by 15%</li>
-                            <li>Built a business expansion model using Python and SQL for geospatial and revenue
-                                forecast analysis across 10 markets</li>
-                            <li>Conducted deep-dive revenue analysis across 15 branches and 4 sectors, identifying key
-                                performance drivers</li>
+                            <li>Analyzed 5+ years of historical performance data across 50+ mutual funds using Mean-Variance Optimization in Python to build risk-adjusted model fund baskets for advisory partners.</li>
+                            <li>Built a Python and SQL market-scoring model across 10 candidate markets to evaluate expansion ROI and recommend 3 priority locations.</li>
+                            <li>Analyzed retention and branch profitability across 15 branches and 4 sectors in Python and Excel, uncovering margin dilution from high-churn liquid funds and supporting a shift toward recurring equity SIPs.</li>
                         </ul>
                         <div class="timeline-tags">
                             <span>Python</span>
